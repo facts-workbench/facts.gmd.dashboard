@@ -1,0 +1,10 @@
+# Keeps the dashboard on this machine. dashboard.py refuses to start
+# unless both settings are in effect.
+
+[server]
+# Streamlit's default listens on every network interface.
+address = "localhost"
+
+[browser]
+# Streamlit's default sends usage statistics to Streamlit.
+gatherUsageStats = false
