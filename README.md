@@ -50,16 +50,27 @@ A downloaded script runs with the environment active and needs this folder to st
 python ~/Downloads/<downloaded-file>.py
 ```
 
-## Notebook
+## Notebooks
 
-`Gmd_notebooks_Combined.ipynb` draws the same figures. To use it:
+How the dashboard came to be:
+
+| Step | What it is | What led to the next step |
+| --- | --- | --- |
+| [Original paper notebooks](https://github.com/pkjr002/facts/tree/main/notebooks/GMD_Paper_Notebooks) | One per figure | Fixed data folder and run date |
+| [One notebook per figure](notebooks) | Rewritten, your own data folder | Same code copied between notebooks |
+| [Combined notebook](Gmd_notebooks_Combined.ipynb) | All six figures, shared code in `src/` | Every change means editing cells |
+| Dashboard | Menus over the same `src/` code | |
+
+Details: [docs/refactoring.md](docs/refactoring.md).
+
+To run a notebook:
 
 ```bash
 pip install jupyterlab ipywidgets
 ```
 
 ```bash
-jupyter lab Gmd_notebooks_Combined.ipynb
+jupyter lab
 ```
 
 ## Problems
