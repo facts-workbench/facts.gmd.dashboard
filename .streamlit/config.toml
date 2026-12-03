@@ -8,3 +8,7 @@ address = "localhost"
 [browser]
 # Streamlit's default sends usage statistics to Streamlit.
 gatherUsageStats = false
+
+[client]
+# Hides the Deploy button, which publishes the app to Streamlit Community Cloud.
+toolbarMode = "viewer"
